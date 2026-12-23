@@ -25,7 +25,7 @@ Self-taught developer, coding for fun and learning.
 <table>
 <tr>
 <td>
-<h3><a href="https://github.com/Maik-0000FF/schnelle-umlaute">schnelle-umlaute</a></h3>
+<p><strong><a href="https://github.com/Maik-0000FF/schnelle-umlaute"><img src="https://raw.githubusercontent.com/Maik-0000FF/schnelle-umlaute/main/docs/assets/favicon-192.png" height="32" align="middle" alt=""></a>&nbsp;&nbsp;<a href="https://github.com/Maik-0000FF/schnelle-umlaute">schnelle-umlaute</a></strong></p>
 <p>Fast accent, umlaut, emoji and snippet input for Linux with a hold and space gesture. Native Fcitx5 addon for X11 and Wayland.</p>
 <p>
 <a href="https://github.com/Maik-0000FF/schnelle-umlaute/stargazers"><img src="https://img.shields.io/github/stars/Maik-0000FF/schnelle-umlaute?style=flat-square&color=lightgrey&logo=github&label=stars" alt="Stars"></a>
@@ -38,7 +38,7 @@ Self-taught developer, coding for fun and learning.
 </tr>
 <tr>
 <td>
-<h3><a href="https://github.com/Maik-0000FF/FinSnap">FinSnap</a></h3>
+<p><strong><a href="https://github.com/Maik-0000FF/FinSnap"><img src="https://raw.githubusercontent.com/Maik-0000FF/FinSnap/main/freecad/finsnap/icons/finsnap.svg" height="32" align="middle" alt=""></a>&nbsp;&nbsp;<a href="https://github.com/Maik-0000FF/FinSnap">FinSnap</a></strong></p>
 <p>FreeCAD workbench that adds breakaway support fins to parts printed standing on an edge.</p>
 <p>
 <a href="https://github.com/Maik-0000FF/FinSnap/stargazers"><img src="https://img.shields.io/github/stars/Maik-0000FF/FinSnap?style=flat-square&color=lightgrey&logo=github&label=stars" alt="Stars"></a>
@@ -51,7 +51,7 @@ Self-taught developer, coding for fun and learning.
 </tr>
 <tr>
 <td>
-<h3><a href="https://github.com/Maik-0000FF/bindpeek">bindpeek</a></h3>
+<p><strong><a href="https://github.com/Maik-0000FF/bindpeek"><img src="https://raw.githubusercontent.com/Maik-0000FF/bindpeek/main/assets/logo-mark-color.svg" height="32" align="middle" alt=""></a>&nbsp;&nbsp;<a href="https://github.com/Maik-0000FF/bindpeek">bindpeek</a></strong></p>
 <p>Shortcut cheat sheet for Wayland: hold a modifier, see what it does.</p>
 <p>
 <a href="https://github.com/Maik-0000FF/bindpeek/stargazers"><img src="https://img.shields.io/github/stars/Maik-0000FF/bindpeek?style=flat-square&color=lightgrey&logo=github&label=stars" alt="Stars"></a>
@@ -64,7 +64,7 @@ Self-taught developer, coding for fun and learning.
 </tr>
 <tr>
 <td>
-<h3><a href="https://github.com/Maik-0000FF/SpaceUX">SpaceUX</a></h3>
+<p><strong><a href="https://github.com/Maik-0000FF/SpaceUX"><img src="https://raw.githubusercontent.com/Maik-0000FF/SpaceUX/main/assets/icons/logo_1024x1024.svg" height="32" align="middle" alt=""></a>&nbsp;&nbsp;<a href="https://github.com/Maik-0000FF/SpaceUX">SpaceUX</a></strong></p>
 <p>Radial command menu for the 3Dconnexion SpaceMouse on Linux: push, tilt or twist to fire actions.</p>
 <p>
 <a href="https://github.com/Maik-0000FF/SpaceUX/stargazers"><img src="https://img.shields.io/github/stars/Maik-0000FF/SpaceUX?style=flat-square&color=lightgrey&logo=github&label=stars" alt="Stars"></a>
@@ -77,7 +77,7 @@ Self-taught developer, coding for fun and learning.
 </tr>
 <tr>
 <td>
-<h3><a href="https://github.com/Maik-0000FF/SpaceMouse_3dconnexion">SpaceMouse_3dconnexion</a></h3>
+<p><strong><a href="https://github.com/Maik-0000FF/SpaceMouse_3dconnexion">SpaceMouse_3dconnexion</a></strong></p>
 <p>SpaceMouse control daemon for Linux: desktop scroll, zoom and workspace switching, plus tuning for FreeCAD and Blender.</p>
 <p>
 <a href="https://github.com/Maik-0000FF/SpaceMouse_3dconnexion/stargazers"><img src="https://img.shields.io/github/stars/Maik-0000FF/SpaceMouse_3dconnexion?style=flat-square&color=lightgrey&logo=github&label=stars" alt="Stars"></a>
@@ -90,7 +90,7 @@ Self-taught developer, coding for fun and learning.
 </tr>
 <tr>
 <td>
-<h3><a href="https://github.com/Maik-0000FF/doc2einvoice">doc2einvoice</a></h3>
+<p><strong><a href="https://github.com/Maik-0000FF/doc2einvoice"><img src="https://raw.githubusercontent.com/Maik-0000FF/doc2einvoice/main/assets/brand/icon.svg" height="32" align="middle" alt=""></a>&nbsp;&nbsp;<a href="https://github.com/Maik-0000FF/doc2einvoice">doc2einvoice</a></strong></p>
 <p>Desktop app that turns PDF documents into EN 16931 e-invoices (ZUGFeRD / Factur-X, XRechnung) and validates them. Offline.</p>
 <p>
 <a href="https://github.com/Maik-0000FF/doc2einvoice/stargazers"><img src="https://img.shields.io/github/stars/Maik-0000FF/doc2einvoice?style=flat-square&color=lightgrey&logo=github&label=stars" alt="Stars"></a>
@@ -103,7 +103,7 @@ Self-taught developer, coding for fun and learning.
 </tr>
 <tr>
 <td>
-<h3><a href="https://github.com/Maik-0000FF/VelocityNvim">VelocityNvim</a></h3>
+<p><strong><a href="https://github.com/Maik-0000FF/VelocityNvim"><img src="https://raw.githubusercontent.com/Maik-0000FF/VelocityNvim/main/assets/images/VelocityNvim_Logo.png" height="32" align="middle" alt=""></a>&nbsp;&nbsp;<a href="https://github.com/Maik-0000FF/VelocityNvim">VelocityNvim</a></strong></p>
 <p>Neovim distribution built on the native vim.pack: fast startup, Rust-powered tools and no plugin manager dependency.</p>
 <p>
 <a href="https://github.com/Maik-0000FF/VelocityNvim/stargazers"><img src="https://img.shields.io/github/stars/Maik-0000FF/VelocityNvim?style=flat-square&color=lightgrey&logo=github&label=stars" alt="Stars"></a>
@@ -116,7 +116,7 @@ Self-taught developer, coding for fun and learning.
 </tr>
 <tr>
 <td>
-<h3><a href="https://github.com/Maik-0000FF/schnelle-zeichen">schnelle-zeichen</a></h3>
+<p><strong><a href="https://github.com/Maik-0000FF/schnelle-zeichen"><img src="https://raw.githubusercontent.com/Maik-0000FF/schnelle-zeichen/main/assets/schnelle-zeichen-logo.svg" height="32" align="middle" alt=""></a>&nbsp;&nbsp;<a href="https://github.com/Maik-0000FF/schnelle-zeichen">schnelle-zeichen</a></strong></p>
 <p>Type any Unicode character and whole text snippets on Linux with hold and leader gestures. Accents, umlauts, emoji, math and more.</p>
 <p>
 <a href="https://github.com/Maik-0000FF/schnelle-zeichen/stargazers"><img src="https://img.shields.io/github/stars/Maik-0000FF/schnelle-zeichen?style=flat-square&color=lightgrey&logo=github&label=stars" alt="Stars"></a>
