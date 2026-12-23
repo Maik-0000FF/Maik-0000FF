@@ -51,6 +51,19 @@ Self-taught developer, coding for fun and learning.
 </tr>
 <tr>
 <td>
+<p><strong><a href="https://github.com/Maik-0000FF/plink-arena"><img src="https://raw.githubusercontent.com/Maik-0000FF/plink-arena/main/assets/icon.svg" height="32" align="middle" alt=""></a>&nbsp;&nbsp;<a href="https://github.com/Maik-0000FF/plink-arena">plink-arena</a></strong></p>
+<p>Browser game of skill: hold a webcam in your hand, aim at the screen and fire with the mouse button. Ten games, no installation, works offline.</p>
+<p>
+<a href="https://github.com/Maik-0000FF/plink-arena/stargazers"><img src="https://img.shields.io/github/stars/Maik-0000FF/plink-arena?style=flat-square&color=lightgrey&logo=github&label=stars" alt="Stars"></a>
+<a href="https://github.com/Maik-0000FF/plink-arena/forks"><img src="https://img.shields.io/github/forks/Maik-0000FF/plink-arena?style=flat-square&color=lightgrey&label=forks" alt="Forks"></a>
+<a href="https://github.com/Maik-0000FF/plink-arena/issues"><img src="https://img.shields.io/github/issues/Maik-0000FF/plink-arena?style=flat-square&label=issues" alt="Open issues"></a>
+<a href="https://github.com/Maik-0000FF/plink-arena/pulls"><img src="https://img.shields.io/github/issues-pr/Maik-0000FF/plink-arena?style=flat-square&label=PRs" alt="Open pull requests"></a>
+<img src="https://img.shields.io/github/languages/top/Maik-0000FF/plink-arena?style=flat-square&color=f1e05a" alt="Main language">
+</p>
+</td>
+</tr>
+<tr>
+<td>
 <p><strong><a href="https://github.com/Maik-0000FF/FinSnap"><img src="https://raw.githubusercontent.com/Maik-0000FF/FinSnap/main/freecad/finsnap/icons/finsnap.svg" height="32" align="middle" alt=""></a>&nbsp;&nbsp;<a href="https://github.com/Maik-0000FF/FinSnap">FinSnap</a></strong></p>
 <p>FreeCAD workbench that adds breakaway support fins to parts printed standing on an edge.</p>
 <p>
